@@ -1,0 +1,15 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[72.8680,19.0650]},"properties":{"id":1,"name":"DEMO - BKC fast charger","operator":"Demo Operator","confidence":0.9,"sources":["demo"],"connectors":{"CCS2":{"kw":60,"qty":2},"TYPE2":{"kw":22,"qty":2}}}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[72.8250,18.9950]},"properties":{"id":2,"name":"DEMO - Lower Parel mall","operator":"Demo Operator","confidence":0.7,"sources":["demo"],"connectors":{"TYPE2":{"kw":7.4,"qty":4},"CCS2":{"kw":30,"qty":1}}}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[72.8890,19.0860]},"properties":{"id":3,"name":"DEMO - Kurla mall","operator":"Demo Operator","confidence":0.7,"sources":["demo"],"connectors":{"CCS2":{"kw":60,"qty":1},"TYPE2":{"kw":7.4,"qty":2}}}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[73.0180,19.0230]},"properties":{"id":4,"name":"DEMO - Navi Mumbai Seawoods","operator":"Demo Operator","confidence":0.7,"sources":["demo"],"connectors":{"CCS2":{"kw":120,"qty":2}}}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[72.9700,19.2000]},"properties":{"id":5,"name":"DEMO - Thane","operator":"Demo Operator","confidence":0.4,"sources":["demo"],"connectors":{"TYPE2":{"kw":7.4,"qty":2},"BHARAT_AC001":{"kw":3.3,"qty":1}}}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[73.2800,18.8000]},"properties":{"id":6,"name":"DEMO - Expressway stop (Sajgaon area)","operator":"Demo Operator","confidence":0.7,"sources":["demo"],"connectors":{"CCS2":{"kw":180,"qty":2},"CHADEMO":{"kw":50,"qty":1}}}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[73.4100,18.7500]},"properties":{"id":7,"name":"DEMO - Lonavala","operator":"Demo Operator","confidence":0.4,"sources":["demo"],"connectors":{"CCS2":{"kw":60,"qty":1}}}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[73.7600,18.5990]},"properties":{"id":8,"name":"DEMO - Pune Wakad","operator":"Demo Operator","confidence":0.7,"sources":["demo"],"connectors":{"CCS2":{"kw":60,"qty":2},"TYPE2":{"kw":22,"qty":2}}}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[73.7870,18.5590]},"properties":{"id":9,"name":"DEMO - Pune Baner","operator":"Demo Operator","confidence":0.7,"sources":["demo"],"connectors":{"TYPE2":{"kw":7.4,"qty":3},"CCS2":{"kw":30,"qty":1}}}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[73.8800,18.5130]},"properties":{"id":10,"name":"DEMO - Pune Camp","operator":"Demo Operator","confidence":0.4,"sources":["demo"],"connectors":{"BHARAT_DC001":{"kw":15,"qty":1},"BHARAT_AC001":{"kw":3.3,"qty":1}}}}
+  ]
+}
