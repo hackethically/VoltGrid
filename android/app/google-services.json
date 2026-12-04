@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "902736439324",
+    "project_id": "voltgrid-2027",
+    "storage_bucket": "voltgrid-2027.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:902736439324:android:08864f6d458ca9b0ce17d9",
+        "android_client_info": {
+          "package_name": "com.example.voltgrid"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "902736439324-s8nc62if8pe6fqm42u1himtejtv95qml.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSgMHfhf335GhEKJXNABdCE1CCZABNjDw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "902736439324-s8nc62if8pe6fqm42u1himtejtv95qml.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "902736439324-3p7a83tl4p7nuvr0m6s4og2cp1d8p4jd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.voltgrid"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

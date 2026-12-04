@@ -1,42 +1,34 @@
 import 'package:flutter/material.dart';
-
-import 'models/station.dart';
-import 'screens/map_screen.dart';
-import 'services/live_status_service.dart';
-import 'services/server_clock.dart';
-import 'services/station_repository.dart';
+import 'package:firebase_core/firebase_core.dart';
+import 'firebase_options.dart';
+import 'screens/login_screen.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  final clock = ServerClock();
-  await clock.sync(); // 1. get one trusted time first
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
+  );
 
-  final stations = await StationRepository().load(); // 2. load chargers
-  final live = LiveStatusService(clock)..startSimulation(stations); // 3. demo live status
-
-  runApp(VoltGridApp(stations: stations, live: live, clock: clock));
+  runApp(const VoltgridApp());
 }
 
-class VoltGridApp extends StatelessWidget {
-  const VoltGridApp({
-    super.key,
-    required this.stations,
-    required this.live,
-    required this.clock,
-  });
-
-  final List<Station> stations;
-  final LiveStatusService live;
-  final ServerClock clock;
+class VoltgridApp extends StatelessWidget {
+  const VoltgridApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'VoltGrid',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(colorSchemeSeed: const Color(0xFF0B6E4F), useMaterial3: true),
-      home: MapScreen(stations: stations, live: live, clock: clock),
+      title: 'Voltgrid',
+      theme: ThemeData(
+        useMaterial3: true,
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: const Color(0xFF16A34A),
+        ),
+        scaffoldBackgroundColor: const Color(0xFFF6F8F7),
+      ),
+      home: const LoginScreen(),
     );
   }
 }
